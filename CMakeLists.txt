@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 4.3)
-project(untitled1)
+project(untitled2 C)
 
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_C_STANDARD 11)
 
-add_executable(untitled1 main.cpp)
+add_executable(untitled2 main.c)
