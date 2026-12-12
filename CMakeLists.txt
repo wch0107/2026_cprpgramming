@@ -1,6 +1,7 @@
-cmake_minimum_required(VERSION 4.3)
-project(untitled2 C)
+cmake_minimum_required(VERSION 4.4)
+project(untitled C)
 
 set(CMAKE_C_STANDARD 11)
 
-add_executable(untitled2 main.c)
+add_executable(untitled main.c
+        "자판기 프로그램.h")
